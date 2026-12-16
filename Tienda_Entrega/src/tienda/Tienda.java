@@ -13,7 +13,7 @@ import java.awt.event.ActionEvent;
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
 
-public class Tienda {
+public class Tienda { 
 
 	private JFrame frmTienda;
 	
